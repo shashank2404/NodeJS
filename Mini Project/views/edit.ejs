@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-zinc-900 min-h-screen">
+
+    <!-- Main Container -->
+    <div class="max-w-3xl mx-auto p-6">
+
+       
+
+        <!-- Create Post Card -->
+        <div class="bg-zinc-800 rounded-xl p-6 shadow-md">
+
+            <h5 class="text-white text-lg mb-4">
+                Update Post
+            </h5>
+
+            <form action="/update/<%= post._id %>" method="post" class="flex flex-col gap-4">
+
+                <textarea 
+                    name="content"
+                    class="w-full h-32 bg-zinc-900 text-white rounded-lg p-4 outline-none resize-none"
+                    placeholder="What's on your mind?"
+                ><%= post.content %></textarea>
+                <input class="px-3 py-2 w-40 text-sm bg-blue-500 block rounded-md mt-2 "
+                type="submit"
+                value="Update Post"
+                />
+                
+
+            </form>
+
+        </div>
+
+    </div>
+   
+
+
+
+
+</body>
+</html>

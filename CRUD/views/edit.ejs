@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Application</title>
+
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="h-screen">
+    <div class="w-full h-full bg-zinc-800 text-white p-10">
+       
+        <form action="/update/<%=editUser._id%>" method="post">
+            <input class="bg-zinc-700 border-2 bg-transparent px-5 py-3 rounded-lg outline-none" name="name" type="text" value="<%=editUser.name%>" placeholder="Enter your name">
+            <input class="bg-zinc-700 border-2 bg-transparent px-5 py-3 rounded-lg outline-none"name="email" type="text" value="<%=editUser.email%>" placeholder="Enter your email">
+            <input class="bg-zinc-700 border-2 bg-transparent px-5 py-3 rounded-lg outline-none" name="image" type="text" value="<%=editUser.image%>" placeholder="image url">
+            <input class="bg-blue-600 px-5 py-3 ml-5 rounded-lg cursor-pointer hover:bg-blue-700 transition-all" type="submit" value="Update User">
+        </form>
+
+    </div>
+</body>
+</html>
